@@ -5,6 +5,22 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.21.0+74] - 2026-12-20
+
+### New features
+- Automatic diagnostic dashboard creation for devices
+- 2-bit control dashboard widget: a switch selects Bit 1 and a button sends both bits, for DPT 2 priority controls and any 2-bit group address.
+- Color status dashboard widget: shows the color, white and brightness an RGB, RGBW or tunable white light reports.
+
+### Improved
+- New ETS Project area and comm. object icons
+- Value Status can display two-bit KNX values one bit at a time.
+- Value Status can display four-bit KNX values (DPT 3 dimming and blind control) as direction and step.
+- Value Status can display scenes (DPT 17 and DPT 18) as the scene number, and whether it was saved.
+- Value Control can send DPT 20 modes (e.g. HVAC mode): picking such an address fills a button per mode.
+- The Generics picker lists each control next to its matching status widget.
+- Dashboard widget titles can wrap to two lines when space permits.
+
 ## [1.20.0+73] - 2026-11-25
 
 ### New features
